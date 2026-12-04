@@ -1069,6 +1069,7 @@ cmdRansomware.*
 *.crptd
 *.crptrgr
 *.crptxxx
+*.crpx0
 *.CRRRT
 *.cruel
 *.crxx
@@ -5284,6 +5285,7 @@ VictemKey_*_*
 *.yUixN
 *.Yurei
 *.yum
+*.yyt204
 *.yyto
 *.yytw
 *.YYYYBJQOQDU

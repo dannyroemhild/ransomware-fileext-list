@@ -2028,6 +2028,7 @@ DesktopOsiris.*
 *.GoRansom
 *.gore
 *.Gorgon
+*.gorgona
 *.GORILLA
 *.gosw
 *.Got
@@ -4450,6 +4451,7 @@ RESTORE-SIGRUN.*
 *.sivo
 *.sjjpu
 @sj.ms
+*.skat22
 *.skeleton
 *.skjdthghh
 *.Skull
